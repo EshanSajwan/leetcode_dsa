@@ -1628,6 +1628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Lifting
 |  |
 | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1483-kth-ancestor-of-a-tree-node) |
 ## Euclidean Algorithm
 |  |
@@ -1641,4 +1642,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0933-number-of-recent-calls) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
