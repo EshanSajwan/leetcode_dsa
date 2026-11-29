@@ -10,20 +10,21 @@
 class Solution {
     TreeNode lca = null;
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
-        dfs(root , p , q);
+        find(root , p , q);
         return lca;
     }
-    boolean dfs(TreeNode root , TreeNode p , TreeNode q){
+    private boolean find(TreeNode root , TreeNode p , TreeNode q){
         if(root == null) return false;
-        boolean left = false , right = false;
-        left = dfs(root.left , p , q);
-        right = dfs(root.right , p , q);
-        if(lca == null){ //only check if lca is not found yet;
-            if(left && right)
-                 lca = root;
-            else if((left || right) && (root == p || root == q))
-                 lca = root;
+        boolean left = find(root.left , p , q) ,
+            right = find(root.right , p , q);
+        if(left && right){
+            lca = root;
+            return true;
         }
-        return left || right || root == p || root == q ;
+        else if((root.val == p.val || root.val == q.val) && (left || right) ){
+            lca = root;
+            return true;
+        }
+        return left || right || root.val == p.val || root.val == q.val;
     }
 }
