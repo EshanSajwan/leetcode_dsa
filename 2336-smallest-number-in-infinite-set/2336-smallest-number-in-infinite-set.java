@@ -1,26 +1,28 @@
 class SmallestInfiniteSet {
-    Set<Integer> set;
-    PriorityQueue<Integer> pq;
-
+    int arr[] ;
+    int i ;
     public SmallestInfiniteSet() {
-        set = new HashSet<>();
-        pq = new PriorityQueue<>();
-        for(int i = 1 ; i < 1002 ; i++){
-            set.add(i);
-            pq.offer(i);
-        }
+        arr = new int[1001];
+        Arrays.fill(arr , 1);
+        i = 1;
     }
     
     public int popSmallest() {
-        int num = pq.poll();
-        set.remove(num);
-        return num;
+        int ans = i;
+        arr[i] = 0;
+        for(int x = i + 1 ; x < 1001 ; x++){
+            if(arr[x] == 1){
+                i = x;
+                break;
+            }
+        }
+        return ans;
     }
     
     public void addBack(int num) {
-        if(!set.contains(num)){
-            pq.offer(num);
-            set.add(num);
+        if(arr[num] == 0){
+            arr[num] = 1;
+            if(num < i) i = num;
         }
     }
 }
