@@ -1,10 +1,10 @@
 class Trie {
-    class Node {
-        Node[] arr ;
+    class Node{
+        Node[] arr;
         boolean flag;
         Node(){
-            arr = new Node[26];
-            flag = false;
+            this.arr = new Node[26];
+            this.flag = false;
         }
     }
     Node root;
@@ -13,36 +13,40 @@ class Trie {
     }
     
     public void insert(String word) {
-        Node curr = root;
-        for(char ch : word.toCharArray()){
-            if(curr.arr[ch - 'a'] != null){
-                curr = curr.arr[ch - 'a'];
-            }
-            else{
-                curr.arr[ch - 'a'] = new Node();
-                curr = curr.arr[ch - 'a'];
-            }
+        put(root , 0 , word);
+    }
+
+    private void put(Node node , int i , String w){
+        if(i == w.length()){
+            node.flag = true;
+            return;
         }
-        curr.flag = true;
+        int index = w.charAt(i) - 'a';
+        if(node.arr[index] == null) node.arr[index] = new Node();
+        put(node.arr[index] , i + 1 , w);
     }
     
     public boolean search(String word) {
-        
-        Node curr = root;
-        for(char ch : word.toCharArray()){
-            if(curr.arr[ch - 'a'] == null) return false;
-            curr = curr.arr[ch - 'a'];
-        }
-        return curr.flag;
+        return find(root , 0 , word);
+    }
+
+    private boolean find(Node node , int i , String w){
+        if(i == w.length()) return node.flag;
+        int index = w.charAt(i) - 'a';
+        if(node.arr[index] == null) return false;
+        return find(node.arr[index] , i +1 , w);
     }
     
     public boolean startsWith(String prefix) {
-        Node curr = root;
-        for(char ch : prefix.toCharArray()){
-            if(curr.arr[ch - 'a'] == null) return false;
-            curr = curr.arr[ch - 'a'];
-        }
-        return true;
+        return isPresent(root , 0 , prefix);
+    }
+
+    private boolean isPresent(Node node , int i , String w){
+        if(i == w.length()) return true;
+        int index = w.charAt(i) - 'a';
+        if(node.arr[index] == null) return false;
+        return isPresent(node.arr
+        [index] , i +1 , w);
     }
 }
 
