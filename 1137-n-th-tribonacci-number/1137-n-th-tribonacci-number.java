@@ -1,16 +1,15 @@
 class Solution {
     public int tribonacci(int n) {
-        if(n == 0) return 0;
-        if(n < 3) return 1;
-
-        int a = 0  , b = 1 , c = 1 , val = 0;
-        for(int i = 3 ; i <= n ;i++){
-            val = a + b + c;
-            a = b ;
-            b=c;
-            c = val;
+        int a = 0 , b = 1 , c = 1;
+        if(n == 0) return a;
+        if(n == 1) return b;
+        if(n == 2) return c;
+        for(int i = 2 ; i < n ; i++){
+            int x = a + b + c;
+            a = b;
+            b = c;
+            c = x;
         }
-        return val;
-
-        }
+        return c;
+    }
 }
