@@ -1,27 +1,24 @@
 class Solution {
-    int sum = 0;
-    List<List<Integer>> ans = new ArrayList<>();
+    List<List<Integer>> al;
     public List<List<Integer>> combinationSum3(int k, int n) {
-        int nums[] ={1 , 2, 3, 4, 5, 6, 7, 8, 9};
-        List<Integer> ds = new ArrayList<>();
-        c3(0 , nums , ds ,  k ,n);
-        return ans;
+        al = new ArrayList<>();
+        build(k , n , new ArrayList<>() , 0);
+        return al;
     }
-    void c3(int i , int[] nums , List<Integer> ds , int k, int n){
-
-        if(sum == n && ds.size() == k){
-            ans.add(new ArrayList<>(ds));
+    private void build(int k , int sum , List<Integer> l , int last){
+        if(k == 0){
+            if(sum == 0){
+                al.add(new ArrayList<>(l));
+            }
             return;
         }
-
-        if(i == nums.length || nums[i] > n || ds.size() > k  ) return ;
-
-        sum += nums[i];
-        ds.add(nums[i]);
-        c3(i+1 , nums , ds ,k , n);
-        sum -= nums[i];
-        ds.removeLast();
-        c3(i+1 , nums , ds , k, n);
-
+        if(sum < 0) return;
+        for(int i = last + 1 ; i < 10 ; i++){
+            if(sum >= i){
+                l.add(i);
+                build(k - 1 , sum - i , l , i);
+                l.removeLast();
+            }
+        }
     }
 }
