@@ -981,6 +981,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0739-daily-temperatures) |
 | [0880-decoded-string-at-index](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0880-decoded-string-at-index) |
+| [0901-online-stock-span](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [0946-validate-stack-sequences](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0946-validate-stack-sequences) |
 | [1003-check-if-word-is-valid-after-substitutions](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1003-check-if-word-is-valid-after-substitutions) |
@@ -1498,6 +1499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0085-maximal-rectangle) |
 | [0402-remove-k-digits](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0402-remove-k-digits) |
 | [0739-daily-temperatures](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0907-sum-of-subarray-minimums) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1673-find-the-most-competitive-subsequence) |
@@ -1568,6 +1570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0535-encode-and-decode-tinyurl](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0535-encode-and-decode-tinyurl) |
 | [0641-design-circular-deque](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0641-design-circular-deque) |
 | [0676-implement-magic-dictionary](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0676-implement-magic-dictionary) |
+| [0901-online-stock-span](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1483-kth-ancestor-of-a-tree-node) |
@@ -1731,6 +1734,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0933-number-of-recent-calls) |
 ## Lowest Common Ancestor
 |  |
