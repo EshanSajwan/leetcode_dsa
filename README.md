@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2748-number-of-beautiful-pairs](https://github.com/EshanSajwan/leetcode_dsa/tree/master/2748-number-of-beautiful-pairs) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3270-find-the-key-of-the-numbers](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3270-find-the-key-of-the-numbers) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3591-check-if-any-element-has-prime-frequency) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3136-valid-word](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3136-valid-word) |
 | [3210-find-the-encrypted-string](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3210-find-the-encrypted-string) |
 | [3223-minimum-length-of-string-after-operations](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3223-minimum-length-of-string-after-operations) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3527-find-the-most-common-response](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3527-find-the-most-common-response) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -808,6 +810,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3242-design-neighbor-sum-service](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3242-design-neighbor-sum-service) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3354-make-array-elements-equal-to-zero) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3522-calculate-score-after-performing-instructions](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3522-calculate-score-after-performing-instructions) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sliding Window
@@ -1372,6 +1375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2400-number-of-ways-to-reach-a-position-after-exactly-k-steps](https://github.com/EshanSajwan/leetcode_dsa/tree/master/2400-number-of-ways-to-reach-a-position-after-exactly-k-steps) |
 | [2514-count-anagrams](https://github.com/EshanSajwan/leetcode_dsa/tree/master/2514-count-anagrams) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 ## Memoization
 |  |
 | ------- |
@@ -1626,6 +1630,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2748-number-of-beautiful-pairs](https://github.com/EshanSajwan/leetcode_dsa/tree/master/2748-number-of-beautiful-pairs) |
+| [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Segment Tree
 |  |
