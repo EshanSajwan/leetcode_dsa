@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0179-largest-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0208-implement-trie-prefix-tree) |
 | [0212-word-search-ii](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0212-word-search-ii) |
+| [0214-shortest-palindrome](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0214-shortest-palindrome) |
 | [0224-basic-calculator](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0224-basic-calculator) |
 | [0241-different-ways-to-add-parentheses](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0242-valid-anagram) |
@@ -1501,6 +1502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0214-shortest-palindrome) |
 | [0572-subtree-of-another-tree](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0572-subtree-of-another-tree) |
 | [0686-repeated-string-match](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0686-repeated-string-match) |
 | [1023-camelcase-matching](https://github.com/EshanSajwan/leetcode_dsa/tree/master/1023-camelcase-matching) |
@@ -1508,6 +1510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0214-shortest-palindrome) |
 | [0535-encode-and-decode-tinyurl](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0535-encode-and-decode-tinyurl) |
 | [0572-subtree-of-another-tree](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0572-subtree-of-another-tree) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
@@ -1718,15 +1721,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0214-shortest-palindrome) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Z Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0686-repeated-string-match) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0214-shortest-palindrome) |
 | [0686-repeated-string-match](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0686-repeated-string-match) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/EshanSajwan/leetcode_dsa/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 ## Boyer–Moore String-Search Algorithm
@@ -1807,4 +1813,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/EshanSajwan/leetcode_dsa/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
